@@ -1,16 +1,13 @@
 手順  
-■コードスキャンにCodeQL CLIを利用する方法について
-
+■コードスキャンにCodeQL CLIを利用する方法について  
 https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/installing-codeql-cli-in-your-ci-system#about-using-the-codeql-cli-for-code-scanning  
 
 
-⓪GitHub Advanced Security の有効化
-
+⓪GitHub Advanced Security の有効化  
 https://docs.github.com/en/enterprise-server@3.1/admin/advanced-security/enabling-github-advanced-security-for-your-enterprise
 
 
-①CodeQL CLI ダウンロード・セットアップ
-
+①CodeQL CLI ダウンロード・セットアップ  
 https://docs.github.com/en/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/installing-codeql-cli-in-your-ci-system#setting-up-the-codeql-cli-in-your-ci-system
 
 > $ wget https\://github.com/github/codeql-action/releases/latest/download/codeql-bundle-linux64.tar.gz  
@@ -21,21 +18,18 @@ https://docs.github.com/en/code-security/secure-coding/using-codeql-code-scannin
 > /＜extraction-root＞/codeql/codeql resolve qlpacks
 
 
-③GHEへのアクセストークン設定
-
+③GHEへのアクセストークン設定  
 https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/installing-codeql-cli-in-your-ci-system#generating-a-token-for-authentication-with-github-enterprise-server
 
 
-■CIシステムへのCodeQL CLIの構成
-
+■CIシステムへのCodeQL CLIの構成  
 https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/configuring-codeql-cli-in-your-ci-system
 
 
 --- 以下チェックアウトしたプロジェクトのルートで実行 ---
 
 
-④コンパイル言語用のデータベースの作成
-
+④コンパイル言語用のデータベースの作成  
 https://codeql.github.com/docs/codeql-cli/creating-codeql-databases/#creating-databases-for-compiled-languages
 
 例）  
@@ -46,8 +40,7 @@ https://codeql.github.com/docs/codeql-cli/creating-codeql-databases/#creating-da
 --source-rootでプロジェクトのルートを別途指定可
 
 
-⑤データベースの分析
-
+⑤データベースの分析  
 https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/configuring-codeql-cli-in-your-ci-system#analyzing-a-codeql-database
 
 例）  
@@ -58,8 +51,7 @@ https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/usi
 ※qls はクエリ
 
 
-⑥結果をGHEにアップロード
-
+⑥結果をGHEにアップロード  
 https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/configuring-codeql-cli-in-your-ci-system#uploading-results-to-github-enterprise-server
 
 例）
