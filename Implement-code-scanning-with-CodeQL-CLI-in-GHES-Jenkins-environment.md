@@ -1,3 +1,9 @@
+目的  
+[GHES(Javaリポジトリ)-Jenkins環境](https://github.com/macnica-networks/demo/issues/1#issue-949306117) に CodeQL CLI によるコードスキャンを組み込む  
+
+結果の構成  
+[こちら](https://github.com/macnica-networks/demo/blob/main/GHAS_Test_Env_Ver2.pdf)
+
 手順  
 ■コードスキャンにCodeQL CLIを利用する方法について  
 https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/using-codeql-code-scanning-with-your-existing-ci-system/installing-codeql-cli-in-your-ci-system#about-using-the-codeql-cli-for-code-scanning  
