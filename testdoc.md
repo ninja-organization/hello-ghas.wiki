@@ -46,9 +46,10 @@ https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/usi
 例）  
 > codeql database analyze /codeql-dbs/example-repo  \  
 >     javascript-code-scanning.qls  
->     --format=sarifv2.1.0 --output=/temp/example-repo-js.sarif
-
+>     --format=sarifv2.1.0 --output=/temp/example-repo-js.sarif  
 ※qls はクエリ
+
+トラブルシューティング：[fatal error](https://github.com/macnica-networks/demo/issues/1#issuecomment-883893508)  
 
 
 ⑥結果をGHEにアップロード  
@@ -58,3 +59,8 @@ https://docs.github.com/en/enterprise-server@3.1/code-security/secure-coding/usi
 > echo "$UPLOAD_TOKEN" | codeql github upload-results --repository=<repository-name> \  
 >       --ref=<ref> --commit=<commit> --sarif=<file> \  
 >       --github-url=<URL> --github-auth-stdin  
+
+トラブルシューティング：  
+* [sarifファイルが無い](https://github.com/macnica-networks/demo/issues/1#issuecomment-883923586)  
+* fatal error([SunCertPathBuilderException](https://github.com/macnica-networks/demo/issues/1#issuecomment-884025415)、[SSLPeerUnverfiedException](https://github.com/macnica-networks/demo/issues/1#issuecomment-887558440))  
+* [REASON: 403: Forbidden](https://github.com/macnica-networks/demo/issues/1#issuecomment-889549365)
